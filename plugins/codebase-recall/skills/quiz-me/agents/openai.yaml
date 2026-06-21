@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quiz Me"
+  short_description: "Recall practice over checked-in code"
+  default_prompt: "Use $quiz-me to run a short quiz over the checked-in revision of this repository."

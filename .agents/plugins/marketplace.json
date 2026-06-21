@@ -1,0 +1,20 @@
+{
+  "name": "codex-skills",
+  "interface": {
+    "displayName": "Codex Skills"
+  },
+  "plugins": [
+    {
+      "name": "codebase-recall",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codebase-recall"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

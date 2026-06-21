@@ -1,0 +1,28 @@
+{
+  "name": "codebase-recall",
+  "version": "0.1.0",
+  "description": "Codebase recall workflows for keeping up with checked-in repository changes.",
+  "author": {
+    "name": "codex-skills contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "codebase",
+    "quiz",
+    "spaced-review"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codebase Recall",
+    "shortDescription": "Recall practice over checked-in code.",
+    "longDescription": "Codebase Recall packages Codex skills that help engineers keep up with fast-moving codebases through source-backed retrieval practice and recent committed-change review.",
+    "developerName": "codex-skills contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": "Use $quiz-me to run a short quiz over the checked-in revision of this repository."
+  }
+}
